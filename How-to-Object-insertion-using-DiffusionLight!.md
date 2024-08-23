@@ -83,7 +83,7 @@ Then, we going to add the background to the render image, by going to the compos
 
 ![image](https://github.com/user-attachments/assets/9df71e83-09f0-4a27-8f5f-e610a8739796)
 
-Well done! After you click the render for one last time. You are now getting the render 
+Well done! After you click the render one last time, You are now getting an image with the new 3D object insert into it!
 
 ![image](https://github.com/user-attachments/assets/7e8ea4be-2241-45a2-8e36-fd74291601fe)
 
