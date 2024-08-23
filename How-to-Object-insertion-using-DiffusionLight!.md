@@ -13,7 +13,7 @@ Assume you already run DiffusionLight. Here we will have 2 images, which are the
 
 ![image](https://github.com/user-attachments/assets/d4fbdf05-a2bd-41e3-85e6-1448d3f4c699)
 
-if you are struggle to get the exr file. please see a tutorial to run diffusion light from https://www.youtube.com/watch?v=gHej6E02wwo
+if you are struggle to get the exr file. please see a tutorial on How to run DiffusionLight from https://www.youtube.com/watch?v=gHej6E02wwo
 
 ## Create the ground plane with Fspy
 We are going to need a "ground plane" to cast shadows. Here, we use Fspy to find where to put the ground plane. Here, we will use the countertop as a ground plane. So, we drag the red line to match the perspective of the countertop and the blue line to match the bottle
