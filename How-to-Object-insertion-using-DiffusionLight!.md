@@ -71,6 +71,9 @@ Then we will add the environment map \to the scene by going to the right side of
 
 ![image](https://github.com/user-attachments/assets/16741c98-6654-4954-a6e5-ad67cee87bd7)
 
+The shading node of world should look like this 
+
+![image](https://github.com/user-attachments/assets/72496d34-42f9-48f3-9b38-5bfab22bff36)
 
 The rendered image should have a shadow like this.
 
