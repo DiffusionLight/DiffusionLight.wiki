@@ -55,7 +55,7 @@ Then, we create a plane to be a background that the shadow will cast on.
 
 ![image](https://github.com/user-attachments/assets/a6e4f349-4a70-4e04-b087-d1cecb7379b9)
 
-Then at the right of the screen, click on the plane go to the object tab > Visibility, and tick *Shadow Catcher*
+Then at the right of the screen, click on the plane and go to the object tab > Visibility, and tick *Shadow Catcher*
 
 ![image](https://github.com/user-attachments/assets/c1b01416-c734-42d8-8986-0331572a912b)
 
